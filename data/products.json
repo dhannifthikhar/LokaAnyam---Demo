@@ -1,0 +1,137 @@
+{
+  "updatedAt": "2026-12-17T00:00:00.000Z",
+  "products": [
+    {
+      "id": "tas-anyam-lontar-nusa",
+      "name": "Tas Anyam Lontar Nusa",
+      "category": "Tas Anyaman",
+      "categoryId": "tas-anyaman",
+      "materials": ["Lontar", "Wastra"],
+      "origin": "Koleksi kriya Nusantara",
+      "motif": "Aksen wastra bernuansa bumi",
+      "status": "available",
+      "segments": ["Harian", "Buah tangan", "Hadiah"],
+      "description": "Tas tangan berstruktur ringan dengan anyaman lontar dan aksen wastra. Dirancang untuk membawa barang esensial saat bepergian.",
+      "dimensions": "28 × 20 × 10 cm",
+      "weight": "Sekitar 380 g",
+      "estimatedProduction": null,
+      "prices": {
+        "IDR": 450000,
+        "USD": 38
+      },
+      "image": "/assets/tas-lontar.svg",
+      "imageAlt": "Ilustrasi tas anyaman lontar dengan aksen wastra",
+      "featured": true
+    },
+    {
+      "id": "pouch-pandan-sela",
+      "name": "Pouch Pandan Sela",
+      "category": "Dompet & Pouch",
+      "categoryId": "dompet-pouch",
+      "materials": ["Pandan", "Katun"],
+      "origin": "Koleksi kriya Nusantara",
+      "motif": "Jalinan pandan rapat",
+      "status": "preorder",
+      "segments": ["Harian", "Buah tangan", "Hadiah"],
+      "description": "Pouch ringkas dengan anyaman pandan dan lapisan katun untuk menyimpan perlengkapan kecil saat bepergian.",
+      "dimensions": "21 × 14 × 5 cm",
+      "weight": "Sekitar 160 g",
+      "estimatedProduction": "2–3 minggu",
+      "prices": {
+        "IDR": 185000,
+        "USD": 16
+      },
+      "image": "/assets/pouch-pandan.svg",
+      "imageAlt": "Ilustrasi pouch pandan dengan anyaman rapat dan ritsleting",
+      "featured": true
+    },
+    {
+      "id": "tas-purun-rantau",
+      "name": "Tas Purun Rantau",
+      "category": "Tas Anyaman",
+      "categoryId": "tas-anyaman",
+      "materials": ["Purun", "Kulit"],
+      "origin": "Koleksi kriya Nusantara",
+      "motif": "Pola silang serat purun",
+      "status": "available",
+      "segments": ["Harian", "Buah tangan"],
+      "description": "Tas bahu dengan jalinan purun dan detail pegangan kulit. Bentuknya lapang untuk menemani aktivitas harian.",
+      "dimensions": "32 × 25 × 12 cm",
+      "weight": "Sekitar 420 g",
+      "estimatedProduction": null,
+      "prices": {
+        "IDR": 385000,
+        "USD": 33
+      },
+      "image": "/assets/tas-purun.svg",
+      "imageAlt": "Ilustrasi tas bahu purun dengan detail pegangan dan serat silang",
+      "featured": false
+    },
+    {
+      "id": "hampers-anyam-saji",
+      "name": "Hampers Anyam Saji",
+      "category": "Suvenir & Hampers",
+      "categoryId": "hampers",
+      "materials": ["Pandan", "Serat alam"],
+      "origin": "Koleksi kriya Nusantara",
+      "motif": "Anyaman serbaguna",
+      "status": "preorder",
+      "segments": ["Hadiah", "Acara / instansi"],
+      "description": "Paket suvenir dengan wadah anyaman yang dapat digunakan kembali. Isi, jumlah, dan kartu ucapan dibicarakan bersama admin.",
+      "dimensions": "Wadah 24 × 16 × 10 cm",
+      "weight": "Bervariasi mengikuti isi paket",
+      "estimatedProduction": "Waktu produksi dikonfirmasi sesuai jumlah",
+      "prices": {
+        "IDR": 295000,
+        "USD": 25
+      },
+      "image": "/assets/hampers-anyam.svg",
+      "imageAlt": "Ilustrasi hampers dalam keranjang pandan dengan isi pilihan",
+      "featured": true
+    },
+    {
+      "id": "dompet-ketak-pesisir",
+      "name": "Dompet Ketak Pesisir",
+      "category": "Dompet & Pouch",
+      "categoryId": "dompet-pouch",
+      "materials": ["Ketak", "Katun"],
+      "origin": "Koleksi kriya Nusantara",
+      "motif": "Anyaman ketak geometris",
+      "status": "soldout",
+      "segments": ["Buah tangan", "Hadiah", "Koleksi"],
+      "description": "Dompet kecil dengan anyaman ketak dan ruang untuk kartu serta uang lipat. Produk ini dapat ditanyakan kembali saat stok tersedia.",
+      "dimensions": "12 × 9 × 2 cm",
+      "weight": "Sekitar 90 g",
+      "estimatedProduction": null,
+      "prices": {
+        "IDR": 210000,
+        "USD": null
+      },
+      "image": "/assets/dompet-ketak.svg",
+      "imageAlt": "Ilustrasi dompet ketak dengan pola silang dan penutup",
+      "featured": false
+    },
+    {
+      "id": "tas-serat-pisang-rona",
+      "name": "Tas Serat Pisang Rona",
+      "category": "Edisi Khusus",
+      "categoryId": "kolektor",
+      "materials": ["Pelepah pisang", "Wastra"],
+      "origin": "Koleksi kriya Nusantara",
+      "motif": "Paduan serat alam dan wastra",
+      "status": "soldout",
+      "segments": ["Koleksi", "Hadiah"],
+      "description": "Tas edisi khusus yang mengeksplorasi serat pelepah pisang dan aksen wastra. Hubungi admin untuk menanyakan ketersediaan edisi berikutnya.",
+      "dimensions": "26 × 19 × 9 cm",
+      "weight": "Sekitar 310 g",
+      "estimatedProduction": null,
+      "prices": {
+        "IDR": 560000,
+        "USD": 48
+      },
+      "image": "/assets/tas-serat-pisang.svg",
+      "imageAlt": "Ilustrasi tas edisi khusus dari serat pelepah pisang dengan aksen wastra",
+      "featured": true
+    }
+  ]
+}

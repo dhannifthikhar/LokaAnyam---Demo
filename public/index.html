@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f2e9">
+    <meta name="description" content="Jelajahi tas, pouch, dan suvenir anyaman pilihan Loka Anyam dengan bahan serat alam dan sentuhan kriya Nusantara.">
+    <title>Loka Anyam — Kriya anyaman untuk keseharian</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+    <script type="module" src="/js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+
+    <header class="site-header">
+      <div class="page-shell header-content">
+        <a class="brand" href="#beranda" aria-label="Loka Anyam, ke beranda">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 42 42" role="img">
+              <path d="M8 11h26M8 20h26M8 29h26M12 7v28M21 7v28M30 7v28" />
+              <path d="M8 11c0 5 4 5 4 9s-4 4-4 9M17 11c0 5 4 5 4 9s-4 4-4 9M26 11c0 5 4 5 4 9s-4 4-4 9" />
+            </svg>
+          </span>
+          <span class="brand-name">Loka Anyam</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Navigasi utama">
+          <a href="#koleksi">Katalog</a>
+          <a href="#instansi">Suvenir instansi</a>
+          <a href="#cerita">Cerita anyaman</a>
+        </nav>
+
+        <a class="header-contact" href="#koleksi">Jelajahi koleksi <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+      </div>
+    </header>
+
+    <main id="konten-utama">
+      <section class="hero page-shell" id="beranda" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Kriya lokal, cerita yang dekat</p>
+          <h1 id="hero-title">Anyaman Nusantara, untuk menemani <em>keseharian.</em></h1>
+          <p class="hero-description">Temukan tas, pouch, dan suvenir pilihan dari serat alam dengan sentuhan kriya lokal. Dibuat dengan teliti, dipilih untuk dipakai dan dikenang.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#koleksi">Jelajahi koleksi <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+            <a class="text-link" href="#instansi">Butuh suvenir untuk acara?</a>
+          </div>
+          <div class="hero-note">
+            <span class="note-mark" aria-hidden="true"></span>
+            <p>Dari serat alam, dirangkai dengan cerita.</p>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img
+              src="/assets/tas-lontar.svg"
+              alt="Ilustrasi tas anyaman lontar dengan aksen wastra"
+              fetchpriority="high"
+            >
+          </div>
+          <div class="hero-caption">
+            <span class="caption-rule"></span>
+            <span>Serat alam, sentuhan tangan</span>
+          </div>
+          <div class="hero-stamp" aria-label="Dikurasi dengan perhatian pada bahan dan detail">
+            <span>Dirangkai</span>
+            <span>dengan</span>
+            <strong>teliti</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="category-section page-shell" aria-labelledby="category-title">
+        <div class="section-heading section-heading-inline">
+          <div>
+            <p class="eyebrow">Jelajahi berdasarkan bentuk</p>
+            <h2 id="category-title">Temukan yang sedang dicari</h2>
+          </div>
+          <p class="section-aside">Setiap jalinan punya cara sendiri untuk menemani hari.</p>
+        </div>
+        <div class="category-list" aria-label="Pilih kategori produk">
+          <button class="category-tile" type="button" data-category="tas-anyaman">
+            <span class="category-number">01</span>
+            <span class="category-title">Tas anyaman</span>
+            <span class="category-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" /></svg></span>
+          </button>
+          <button class="category-tile" type="button" data-category="dompet-pouch">
+            <span class="category-number">02</span>
+            <span class="category-title">Dompet &amp; pouch</span>
+            <span class="category-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" /></svg></span>
+          </button>
+          <button class="category-tile" type="button" data-category="hampers">
+            <span class="category-number">03</span>
+            <span class="category-title">Suvenir &amp; hampers</span>
+            <span class="category-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" /></svg></span>
+          </button>
+          <button class="category-tile" type="button" data-category="kolektor">
+            <span class="category-number">04</span>
+            <span class="category-title">Edisi khusus</span>
+            <span class="category-arrow" aria-hidden="true"><svg class="arrow-icon" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" /></svg></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="audience-section page-shell" aria-labelledby="audience-title">
+        <div class="section-heading">
+          <p class="eyebrow">Untuk cerita yang berbeda</p>
+          <h2 id="audience-title">Dibawa, diberikan, atau disimpan sebagai koleksi.</h2>
+        </div>
+        <div class="audience-grid">
+          <article class="audience-card">
+            <span class="audience-index">01</span>
+            <h3>Instansi pemerintahan</h3>
+            <p>Suvenir kunjungan, hampers, dan pesanan acara dalam jumlah banyak.</p>
+          </article>
+          <article class="audience-card">
+            <span class="audience-index">02</span>
+            <h3>Wisatawan domestik</h3>
+            <p>Buah tangan praktis dengan karakter kriya lokal.</p>
+          </article>
+          <article class="audience-card">
+            <span class="audience-index">03</span>
+            <h3>Usia 25–45+ dan seterusnya</h3>
+            <p>Tas dan pouch anyaman modern untuk rutinitas maupun hadiah.</p>
+          </article>
+          <article class="audience-card">
+            <span class="audience-index">04</span>
+            <h3>Kolektor &amp; pasar ekspor</h3>
+            <p>Edisi kriya pilihan, harga USD, dan konsultasi untuk tujuan luar Indonesia.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="catalog-section" id="koleksi" aria-labelledby="catalog-title">
+        <div class="page-shell">
+          <div class="catalog-heading">
+            <div class="section-heading">
+              <p class="eyebrow">Pilihan Loka Anyam</p>
+              <h2 id="catalog-title">Koleksi anyaman</h2>
+              <p class="catalog-intro">Lihat bahan, status, dan harga sebelum memilih. Untuk pesanan khusus, tim kami siap membantu.</p>
+            </div>
+
+            <fieldset class="market-switch">
+              <legend>Tujuan dan mata uang</legend>
+              <div class="market-options">
+                <button class="market-option is-active" type="button" data-market="IDR" aria-pressed="true">
+                  <span class="market-option-label">Indonesia</span>
+                  <span class="market-option-currency">IDR</span>
+                </button>
+                <button class="market-option" type="button" data-market="USD" aria-pressed="false">
+                  <span class="market-option-label">Luar Indonesia</span>
+                  <span class="market-option-currency">USD</span>
+                </button>
+              </div>
+              <label class="country-field" id="country-field" hidden>
+                <span>Negara tujuan pengiriman</span>
+                <select id="country-select" aria-label="Negara tujuan pengiriman">
+                  <option value="Amerika Serikat">Amerika Serikat</option>
+                  <option value="Australia">Australia</option>
+                  <option value="Jepang">Jepang</option>
+                  <option value="Singapura">Singapura</option>
+                  <option value="Inggris">Inggris</option>
+                  <option value="Negara lain">Negara lain</option>
+                </select>
+              </label>
+              <p class="market-hint">Harga mengikuti tujuan pengiriman yang Anda pilih.</p>
+            </fieldset>
+          </div>
+
+          <div class="catalog-tools">
+            <div class="search-control">
+              <label for="search-input">Cari produk</label>
+              <div class="search-field">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+                <input id="search-input" type="search" autocomplete="off" aria-describedby="search-hint">
+                <button class="search-clear" id="search-clear" type="button" aria-label="Hapus kata pencarian" hidden>Hapus</button>
+              </div>
+              <span class="field-hint" id="search-hint">Coba “tas pandan”, “pouch”, atau “hampers instansi”.</span>
+            </div>
+
+            <div class="filter-control">
+              <label for="category-filter">Jenis produk</label>
+              <select id="category-filter">
+                <option value="">Semua jenis</option>
+                <option value="tas-anyaman">Tas anyaman</option>
+                <option value="dompet-pouch">Dompet &amp; pouch</option>
+                <option value="hampers">Suvenir &amp; hampers</option>
+                <option value="aksesori">Aksesori anyaman</option>
+                <option value="kolektor">Edisi khusus</option>
+              </select>
+            </div>
+
+            <div class="filter-control">
+              <label for="material-filter">Bahan</label>
+              <select id="material-filter">
+                <option value="">Semua bahan</option>
+                <option value="Lontar">Lontar</option>
+                <option value="Purun">Purun</option>
+                <option value="Pandan">Pandan</option>
+                <option value="Ketak">Ketak</option>
+                <option value="Pelepah pisang">Pelepah pisang</option>
+                <option value="Wastra">Wastra</option>
+                <option value="Kulit">Kulit</option>
+              </select>
+            </div>
+
+            <div class="filter-control">
+              <label for="status-filter">Ketersediaan</label>
+              <select id="status-filter">
+                <option value="">Semua status</option>
+                <option value="available">Siap kirim</option>
+                <option value="preorder">Pre-order</option>
+                <option value="soldout">Stok habis</option>
+              </select>
+            </div>
+
+            <div class="filter-control">
+              <label for="segment-filter">Kebutuhan</label>
+              <select id="segment-filter">
+                <option value="">Semua kebutuhan</option>
+                <option value="Harian">Harian</option>
+                <option value="Buah tangan">Buah tangan</option>
+                <option value="Hadiah">Hadiah</option>
+                <option value="Acara / instansi">Acara / instansi</option>
+                <option value="Koleksi">Koleksi</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="active-filters" id="active-filters" hidden>
+            <div class="filter-chips" id="filter-chips"></div>
+            <button class="reset-filters" id="reset-filters" type="button">Hapus semua filter</button>
+          </div>
+
+          <div class="catalog-status-row">
+            <p class="result-count" id="result-count" aria-live="polite"></p>
+            <p class="catalog-currency-note" id="catalog-currency-note">Harga ditampilkan dalam Rupiah Indonesia.</p>
+          </div>
+
+          <div class="fallback-notice" id="fallback-notice" role="status" hidden>
+            <div>
+              <strong>Koleksi tersimpan sedang ditampilkan</strong>
+              <p>Data katalog mungkin belum terbaru. Coba sambungkan kembali untuk memeriksa pembaruan.</p>
+            </div>
+            <button type="button" id="retry-api">Coba API lagi</button>
+          </div>
+
+          <div class="product-grid" id="product-grid" aria-live="polite" aria-busy="true"></div>
+
+          <div class="catalog-state" id="error-state" hidden>
+            <span class="state-symbol state-symbol-error" aria-hidden="true">!</span>
+            <h3>Koleksi belum dapat dimuat</h3>
+            <p>Periksa koneksi Anda, lalu coba lagi. Pilihan pencarian dan filter tetap tersimpan.</p>
+            <button class="button button-primary" id="retry-load" type="button">Coba lagi</button>
+          </div>
+
+          <div class="catalog-state" id="empty-state" hidden>
+            <span class="state-symbol" aria-hidden="true">
+              <svg viewBox="0 0 40 40"><path d="M8 13h24v20H8zM13 13V9h14v4M14 20h12M14 25h8"></path></svg>
+            </span>
+            <h3 id="empty-title">Belum ada anyaman yang cocok</h3>
+            <p id="empty-description">Coba kata lain atau hapus sebagian filter untuk melihat pilihan lainnya.</p>
+            <button class="button button-secondary" id="empty-reset" type="button">Hapus semua filter</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="institution-section page-shell" id="instansi" aria-labelledby="institution-title">
+        <div class="institution-mark" aria-hidden="true">
+          <svg viewBox="0 0 84 84">
+            <path d="M15 20h54M15 32h54M15 44h54M15 56h54M22 14v56M34 14v56M46 14v56M58 14v56" />
+            <path d="M15 20c0 7 7 7 7 12s-7 5-7 12 7 7 7 12-7 5-7 12M34 20c0 7 7 7 7 12s-7 5-7 12 7 7 7 12-7 5-7 12M53 20c0 7 7 7 7 12s-7 5-7 12 7 7 7 12-7 5-7 12" />
+          </svg>
+        </div>
+        <div class="institution-copy">
+          <p class="eyebrow">Untuk momen bersama</p>
+          <h2 id="institution-title">Suvenir acara yang terasa dekat dan berkesan.</h2>
+          <p>Untuk kunjungan, acara instansi, hampers, atau pengadaan dalam jumlah banyak. Ceritakan jumlah, tanggal, dan kebutuhan personalisasi; kami bantu meninjau pilihan yang sesuai.</p>
+          <a class="button button-light" href="#koleksi" data-institution-contact>Konsultasikan pesanan acara <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+        </div>
+        <div class="institution-aside">
+          <span>01 / 03</span>
+          <p>Kurasi bahan<br>Rencana jumlah<br>Diskusi personalisasi</p>
+        </div>
+      </section>
+
+      <section class="story-section page-shell" id="cerita" aria-labelledby="story-title">
+        <div class="story-heading">
+          <p class="eyebrow">Ruang untuk cerita</p>
+          <h2 id="story-title">Bukan sekadar jalinan. Ada bahan, waktu, dan tangan yang merangkainya.</h2>
+        </div>
+        <div class="story-copy">
+          <p>Loka Anyam memilih karya dengan perhatian pada bahan dan fungsi. Lontar, purun, pandan, ketak, dan serat alam lainnya punya karakter yang berbeda; aksen wastra atau kulit hadir seperlunya, tanpa menutupi keindahan jalinan.</p>
+          <p>Setiap produk membawa variasi kecil yang wajar dari kerja tangan. Kami menampilkan informasi bahan dan asal dengan jelas agar Anda tahu apa yang dibawa pulang atau diberikan.</p>
+          <a class="text-link" href="#koleksi">Lihat pilihan yang tersedia <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-shell footer-main">
+        <a class="brand footer-brand" href="#beranda">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 42 42" role="img">
+              <path d="M8 11h26M8 20h26M8 29h26M12 7v28M21 7v28M30 7v28" />
+              <path d="M8 11c0 5 4 5 4 9s-4 4-4 9M17 11c0 5 4 5 4 9s-4 4-4 9M26 11c0 5 4 5 4 9s-4 4-4 9" />
+            </svg>
+          </span>
+          <span class="brand-name">Loka Anyam</span>
+        </a>
+        <p>Anyaman pilihan, untuk dipakai, dibagi, dan dikenang.</p>
+        <a class="footer-link" href="#koleksi">Kembali ke koleksi <svg class="arrow-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6" /></svg></a>
+      </div>
+      <div class="page-shell footer-bottom">
+        <span>Hak cipta 2026 Loka Anyam</span>
+        <span>Kriya lokal, cerita yang dekat.</span>
+      </div>
+    </footer>
+
+    <dialog class="product-dialog" id="product-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="Tutup detail produk">Tutup</button>
+      <div id="product-dialog-content"></div>
+    </dialog>
+
+    <div class="toast-region" id="toast-region" role="status" aria-live="polite"></div>
+  </body>
+</html>

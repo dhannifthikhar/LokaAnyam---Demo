@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720">
+  <defs>
+    <pattern id="wallet-weave" width="32" height="32" patternUnits="userSpaceOnUse">
+      <rect width="32" height="32" fill="#b18b5d" />
+      <path d="M0 7h32M0 23h32" stroke="#d6bd91" stroke-width="9" />
+      <path d="M8 0v32M24 0v32" stroke="#806341" stroke-width="7" />
+    </pattern>
+    <clipPath id="wallet-shape">
+      <rect x="175" y="255" width="450" height="270" rx="28" />
+    </clipPath>
+  </defs>
+  <rect width="800" height="720" fill="#e9e4d9" />
+  <path d="M0 590q190-42 400 5t400-4v129H0z" fill="#ddd4c6" />
+  <ellipse cx="402" cy="555" rx="255" ry="36" fill="#c8bdab" />
+  <rect x="175" y="255" width="450" height="270" rx="28" fill="url(#wallet-weave)" stroke="#634f38" stroke-width="9" />
+  <g clip-path="url(#wallet-shape)">
+    <path d="M155 335h495v126H155z" fill="#81583a" />
+    <path d="M170 354h470M170 382h470M170 410h470M170 438h470" stroke="#c6a475" stroke-width="8" />
+    <path d="M217 330v145M263 330v145M309 330v145M355 330v145M401 330v145M447 330v145M493 330v145M539 330v145" stroke="#60492f" stroke-width="5" />
+  </g>
+  <path d="M520 255v44q0 20 24 20h70" fill="none" stroke="#654f37" stroke-width="9" />
+  <circle cx="574" cy="319" r="10" fill="#e2c99e" stroke="#654f37" stroke-width="4" />
+  <path d="M197 272h406" stroke="#e1c89d" stroke-width="5" />
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720">
+  <defs>
+    <pattern id="purun-weave" width="36" height="36" patternUnits="userSpaceOnUse">
+      <rect width="36" height="36" fill="#9c7d52" />
+      <path d="M0 9h36M0 27h36" stroke="#ceb483" stroke-width="8" />
+      <path d="M9 0v36M27 0v36" stroke="#715b3d" stroke-width="8" />
+      <path d="M0 18h36M18 0v36" stroke="#b89a6b" stroke-width="3" />
+    </pattern>
+    <clipPath id="shoulder-bag">
+      <path d="M180 270q220-42 440 0l-26 310q-194 35-388 0z" />
+    </clipPath>
+  </defs>
+  <rect width="800" height="720" fill="#e9e2d5" />
+  <circle cx="195" cy="165" r="90" fill="#ddd1bc" />
+  <path d="M0 625q180-35 400 0t400-4v99H0z" fill="#dbd0c0" />
+  <path d="M276 280v-76a124 124 0 0 1 248 0v76" fill="none" stroke="#674d35" stroke-width="27" stroke-linecap="round" />
+  <path d="M288 277v-73a112 112 0 0 1 224 0v73" fill="none" stroke="#d1b98e" stroke-width="7" stroke-linecap="round" />
+  <path d="M180 270q220-42 440 0l-26 310q-194 35-388 0z" fill="url(#purun-weave)" stroke="#674d35" stroke-width="8" />
+  <g clip-path="url(#shoulder-bag)">
+    <path d="M170 472q230-30 460 0v91q-230 35-460 0z" fill="#75563a" />
+    <path d="M184 490q220-30 432 0M182 520q220-27 435 0M180 550q220-25 438 0" fill="none" stroke="#c7a775" stroke-width="7" />
+    <path d="M246 478v96M554 477v97" stroke="#cbb28a" stroke-width="10" />
+  </g>
+  <path d="M180 273q220-42 440 0" fill="none" stroke="#674d35" stroke-width="9" />
+  <path d="M181 471q219-30 438 0" fill="none" stroke="#674d35" stroke-width="5" />
+</svg>

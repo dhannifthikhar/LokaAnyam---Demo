@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720">
+  <defs>
+    <pattern id="hampers-weave" width="38" height="38" patternUnits="userSpaceOnUse">
+      <rect width="38" height="38" fill="#a78355" />
+      <path d="M0 8h38M0 28h38" stroke="#d5b986" stroke-width="11" />
+      <path d="M9 0v38M29 0v38" stroke="#795d3e" stroke-width="8" />
+    </pattern>
+  </defs>
+  <rect width="800" height="720" fill="#e8e2d6" />
+  <circle cx="605" cy="150" r="105" fill="#ddd1bd" />
+  <path d="M0 603q180-34 400 0t400-10v127H0z" fill="#dcd2c2" />
+  <ellipse cx="400" cy="589" rx="245" ry="32" fill="#c8bba6" />
+  <path d="M235 275v-55a165 165 0 0 1 330 0v55" fill="none" stroke="#6d5539" stroke-width="19" stroke-linecap="round" />
+  <path d="M257 283h286l-25 278H282z" fill="url(#hampers-weave)" stroke="#6d5539" stroke-width="8" />
+  <path d="M245 276h310v38H245z" fill="#74563a" />
+  <path d="M254 288h292M254 300h292" stroke="#d7bd91" stroke-width="4" />
+  <path d="M290 281v280M510 281v280" stroke="#735638" stroke-width="7" />
+  <path d="M297 390h206v140H297z" fill="#f3ead9" stroke="#8d6948" stroke-width="5" />
+  <path d="M318 421h165M318 443h165M318 465h112" stroke="#b18c5a" stroke-width="5" />
+  <path d="M332 388v-52q0-26 25-26t25 26v52" fill="none" stroke="#9c4d38" stroke-width="12" />
+  <path d="M416 390v-64q0-20 21-20t21 20v64" fill="none" stroke="#536047" stroke-width="12" />
+  <path d="M257 315h286" stroke="#6d5539" stroke-width="5" />
+</svg>

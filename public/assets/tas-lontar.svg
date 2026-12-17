@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720">
+  <defs>
+    <pattern id="lontar-weave" width="42" height="42" patternUnits="userSpaceOnUse">
+      <rect width="42" height="42" fill="#b99361" />
+      <path d="M0 8h42M0 29h42" stroke="#ddc18d" stroke-width="12" />
+      <path d="M9 0v42M31 0v42" stroke="#8b6945" stroke-width="9" />
+      <path d="M0 18h42M19 0v42" stroke="#c6a574" stroke-width="3" />
+    </pattern>
+    <clipPath id="bag-shape">
+      <path d="M205 275q195-34 390 0l-38 325q-157 35-314 0z" />
+    </clipPath>
+  </defs>
+  <rect width="800" height="720" fill="#e9e3d7" />
+  <circle cx="605" cy="145" r="92" fill="#d9cdb8" />
+  <path d="M0 620q200-48 400 0t400 0v100H0z" fill="#ddd4c5" />
+  <path d="M292 285V190a108 108 0 0 1 216 0v95" fill="none" stroke="#735638" stroke-linecap="round" stroke-width="27" />
+  <path d="M302 280V191a98 98 0 0 1 196 0v89" fill="none" stroke="#cfb486" stroke-linecap="round" stroke-width="7" />
+  <path d="M205 275q195-34 390 0l-38 325q-157 35-314 0z" fill="url(#lontar-weave)" stroke="#725438" stroke-width="8" />
+  <g clip-path="url(#bag-shape)">
+    <path d="M180 420h440v78H180z" fill="#94513b" />
+    <path d="M190 438h420M190 457h420M190 477h420" stroke="#d7b995" stroke-width="5" />
+    <path d="M235 430v55M270 430v55M305 430v55M340 430v55M375 430v55M410 430v55M445 430v55M480 430v55M515 430v55M550 430v55" stroke="#704835" stroke-width="3" />
+  </g>
+  <path d="M203 277q197-32 394 0" fill="none" stroke="#725438" stroke-width="9" />
+  <circle cx="400" cy="309" r="7" fill="#5c4934" />
+</svg>

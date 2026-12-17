@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720">
+  <defs>
+    <pattern id="pandan-weave" width="34" height="34" patternUnits="userSpaceOnUse">
+      <rect width="34" height="34" fill="#a98558" />
+      <path d="M0 6h34M0 23h34" stroke="#d1b785" stroke-width="10" />
+      <path d="M8 0v34M26 0v34" stroke="#826544" stroke-width="7" />
+    </pattern>
+    <clipPath id="pouch-shape">
+      <path d="M200 265q200 25 400 0v280q-200 28-400 0z" />
+    </clipPath>
+  </defs>
+  <rect width="800" height="720" fill="#e8e4d8" />
+  <path d="M0 560q180-40 400 10t400-4v154H0z" fill="#ded6c8" />
+  <ellipse cx="400" cy="570" rx="245" ry="33" fill="#c7bba7" />
+  <path d="M200 265q200 25 400 0v280q-200 28-400 0z" fill="url(#pandan-weave)" stroke="#6c563b" stroke-width="8" />
+  <g clip-path="url(#pouch-shape)">
+    <path d="M188 395h424v26H188z" fill="#984b36" />
+    <path d="M190 401h420M190 414h420" stroke="#dfc7a6" stroke-width="3" />
+    <path d="M248 275v275M552 275v275" stroke="#745c3d" stroke-width="7" opacity=".8" />
+  </g>
+  <path d="M200 267q200 25 400 0" fill="none" stroke="#6c563b" stroke-width="10" />
+  <path d="M526 265v-25h42v25" fill="#b48b55" stroke="#6c563b" stroke-width="5" />
+  <circle cx="547" cy="232" r="8" fill="#6c563b" />
+</svg>
